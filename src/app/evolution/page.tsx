@@ -171,7 +171,7 @@ export default function EvolutionPage() {
                     <p className="text-gray-400 mb-6">Align your career with the trajectory of the future.</p>
                     <Link href="/analyzer" className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-white text-black font-bold hover:scale-105 transition-transform shadow-[0_0_40px_rgba(255,255,255,0.2)]">
                         <span>⚡</span>
-                        Analyze My Resume Against This Timeline
+                        Innovation begins with an engineer’s mindset.
                     </Link>
                 </div>
             </div>

@@ -1,0 +1,62 @@
+# SAMPLE RESUME FOR TESTING
+
+Name: Alex Johnson
+Email: alex.johnson@email.com
+Phone: (555) 123-4567
+GitHub: github.com/alexjohnson
+Portfolio: alexjohnson.dev
+
+## PROFESSIONAL SUMMARY
+Full Stack Developer with 3 years of experience building modern web applications. Passionate about creating user-friendly interfaces and scalable backend systems. Strong problem-solving skills and collaborative team player.
+
+## TECHNICAL SKILLS
+- **Languages**: JavaScript, TypeScript, Python, HTML, CSS, SQL
+- **Frontend**: React, Next.js, Vue.js, Redux, Tailwind CSS, Sass
+- **Backend**: Node.js, Express, Django, FastAPI, REST APIs
+- **Databases**: MongoDB, PostgreSQL, MySQL, Redis
+- **Tools & DevOps**: Git, Docker, AWS, CI/CD, Webpack, Jest
+- **Other**: Agile, Scrum, Unit Testing, GraphQL, Socket.io
+
+## WORK EXPERIENCE
+
+### Full Stack Developer | TechCorp Inc.
+*January 2023 - Present*
+- Developed and maintained React-based web applications serving 50,000+ users
+- Built RESTful APIs using Node.js and Express with MongoDB
+- Implemented CI/CD pipelines reducing deployment time by 40%
+- Collaborated with cross-functional teams using Agile methodology
+
+### Junior Web Developer | StartupXYZ
+*June 2021 - December 2022*
+- Created responsive user interfaces using React and Tailwind CSS
+- Integrated third-party APIs and payment gateways (Stripe, PayPal)
+- Optimized application performance, improving load times by 30%
+- Wrote unit tests using Jest achieving 85% code coverage
+
+## EDUCATION
+
+### Bachelor of Science in Computer Science
+University of Technology | 2017 - 2021
+- Relevant Coursework: Data Structures, Algorithms, Web Development, Database Systems
+- GPA: 3.7/4.0
+
+## PROJECTS
+
+### E-Commerce Platform
+- Built full-stack e-commerce application using MERN stack
+- Implemented user authentication, shopping cart, and payment processing
+- Deployed on AWS with Docker containers
+
+### Task Management App
+- Developed real-time collaborative task manager using Next.js and Socket.io
+- Integrated PostgreSQL database with Prisma ORM
+- Implemented role-based access control
+
+## CERTIFICATIONS
+- AWS Certified Developer - Associate
+- MongoDB Certified Developer
+
+---
+
+This is a sample resume for testing the Gap Analyzer resume upload feature.
+You can save this as a .txt file and convert it to PDF or DOCX to test the upload functionality.

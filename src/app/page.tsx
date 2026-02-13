@@ -1,65 +1,52 @@
-import Image from "next/image";
+import Link from "next/link";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <main className="flex flex-col items-center justify-center min-h-screen p-6 text-center">
+      <div className="max-w-4xl mx-auto space-y-8">
+        <div className="inline-flex items-center px-3 py-1 text-sm font-medium rounded-full bg-white/5 border border-white/10 text-primary mb-4">
+          <span className="relative flex h-2 w-2 mr-2">
+            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
+            <span className="relative inline-flex rounded-full h-2 w-2 bg-cyan-500"></span>
+          </span>
+          SDG 4 & 8 Aligned
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
+
+        <h1 className="text-6xl md:text-8xl font-extrabold tracking-tight animate-slide-right animate-float">
+          <span className="gradient-text animate-gradient-text">SKILL</span> Engine
+        </h1>
+
+        <p className="text-xl md:text-2xl text-gray-400 max-w-2xl mx-auto font-light">
+          Bridge the "Degree Factory" syndrome. Analyze live market trends and align your curriculum with real-world industry demands.
+        </p>
+
+        <div className="flex flex-wrap items-center justify-center gap-4 pt-8">
+          <a href="/analyzer" className="px-8 py-4 rounded-full bg-white text-black font-bold hover:bg-gray-200 transition-all transform hover:scale-105 glow-shadow">
+            Start Gap Analysis
           </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
+          <a href="/trends" className="px-8 py-4 rounded-full bg-white/5 border border-white/10 font-bold hover:bg-white/10 transition-all text-white">
+            View Job Trends
           </a>
         </div>
-      </main>
-    </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-24 text-left">
+          <Link href="/intelligence" className="glass-card p-8 space-y-4 hover:border-primary/50 transition-colors block text-left">
+            <div className="h-12 w-12 rounded-lg bg-primary/20 flex items-center justify-center text-primary text-2xl">🔍</div>
+            <h3 className="text-xl font-bold">Live Scraping</h3>
+            <p className="text-gray-400 text-sm">Real-time job market analysis from LinkedIn, Naukri, and more.</p>
+          </Link>
+          <Link href="/evolution" className="glass-card p-8 space-y-4 hover:border-secondary/50 transition-colors block text-left">
+            <div className="h-12 w-12 rounded-lg bg-secondary/20 flex items-center justify-center text-secondary text-2xl">📊</div>
+            <h3 className="text-xl font-bold">Industry Evolutions</h3>
+            <p className="text-gray-400 text-sm">Visualize the growth of tech skills from Web 1.0 to Quantum AI.</p>
+          </Link>
+          <Link href="/learning" className="glass-card p-8 space-y-4 hover:border-accent/50 transition-colors block text-left">
+            <div className="h-12 w-12 rounded-lg bg-accent/20 flex items-center justify-center text-accent text-2xl">🛣️</div>
+            <h3 className="text-xl font-bold">Bridge Roadmaps</h3>
+            <p className="text-gray-400 text-sm">Find curated free courses and documentation to bridge your skill gaps.</p>
+          </Link>
+        </div>
+      </div>
+    </main>
   );
 }
